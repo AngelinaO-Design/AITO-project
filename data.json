@@ -1,0 +1,125 @@
+{
+  "candidates": [
+    {
+      "name": "Jordan Alvarez",
+      "career_stage": "Mid-Level Professional",
+      "education_certifications": [
+        "Bachelor of Science in Information Systems",
+        "Certified Scrum Master (CSM)",
+        "CompTIA Security+"
+      ],
+      "work_authorization": "Authorized to work in the United States without sponsorship",
+      "availability": "Available to start within 3 weeks",
+      "preferred_work_style": [
+        "Collaborative environment",
+        "Clear communication",
+        "Structured workflows",
+        "Independent project ownership"
+      ],
+      "work_preference": "Hybrid or Remote",
+      "location": "Philadelphia Metropolitan Area",
+      "timezone": "Eastern",
+      "salary_range": "85000-100000",
+      "career_goals": [
+        "Expand cybersecurity and cloud infrastructure experience",
+        "Move toward Security Architecture or Technical Leadership"
+      ]
+    },
+    {
+      "name": "Priya Raman",
+      "career_stage": "Entry-Level",
+      "education_certifications": [
+        "Bachelor of Science in Data Science",
+        "Google Data Analytics Certificate",
+        "Python for Everybody Certification"
+      ],
+      "work_authorization": "Authorized to work in the United States",
+      "availability": "Available immediately",
+      "preferred_work_style": [
+        "Structured mentorship",
+        "Project-based learning",
+        "Collaborative teams"
+      ],
+      "work_preference": "Remote or Hybrid",
+      "location": "Austin, Texas",
+      "timezone": "Central",
+      "salary_range": "60000-70000",
+      "career_goals": [
+        "Develop data analysis and visualization experience",
+        "Transition into Machine Learning Engineering"
+      ]
+    },
+    {
+      "name": "Marcus Bennett",
+      "career_stage": "Career Switcher",
+      "education_certifications": [
+        "Associate Degree in Business Administration",
+        "AWS Certified Cloud Practitioner",
+        "Linux System Administration (Self-Taught)"
+      ],
+      "work_authorization": "Authorized to work in the United States",
+      "availability": "Available within 1 month",
+      "preferred_work_style": [
+        "Hands-on technical work",
+        "Problem solving",
+        "Clear performance metrics"
+      ],
+      "work_preference": "Onsite or Hybrid",
+      "location": "Detroit, Michigan",
+      "timezone": "Eastern",
+      "salary_range": "65000-80000",
+      "career_goals": [
+        "Enter Cloud Support or Infrastructure roles",
+        "Become a Cloud Solutions Architect"
+      ]
+    },
+    {
+      "name": "Elena Petrova",
+      "career_stage": "Senior Professional",
+      "education_certifications": [
+        "Master\u2019s Degree in Software Engineering",
+        "Certified Kubernetes Administrator (CKA)",
+        "AWS Certified DevOps Engineer"
+      ],
+      "work_authorization": "Permanent U.S. Resident",
+      "availability": "Available in 2 months",
+      "preferred_work_style": [
+        "High autonomy",
+        "Strategic leadership involvement",
+        "Cross-functional collaboration"
+      ],
+      "work_preference": "Fully Remote",
+      "location": "Seattle, Washington",
+      "timezone": "Pacific",
+      "salary_range": "145000-165000",
+      "career_goals": [
+        "Lead DevOps transformation initiatives",
+        "Move into Platform Engineering Leadership"
+      ]
+    },
+    {
+      "name": "Sofia Martinez",
+      "career_stage": "Mid-Level Professional",
+      "education_certifications": [
+        "Bachelor of Arts in Human-Computer Interaction",
+        "UX Design Professional Certificate (Google)",
+        "Certified Usability Analyst (CUA)"
+      ],
+      "work_authorization": "Authorized to work in the United States",
+      "availability": "Available immediately",
+      "preferred_work_style": [
+        "User research-driven design",
+        "Product and engineering collaboration",
+        "Iterative development cycles"
+      ],
+      "work_preference": "Hybrid",
+      "location": "San Diego, California",
+      "timezone": "Pacific",
+      "salary_range": "85000-105000",
+      "career_goals": [
+        "Expand accessibility and design systems expertise",
+        "Move into Product Design Leadership"
+      ]
+    }
+  ]
+}
